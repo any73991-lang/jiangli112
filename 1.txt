@@ -1,0 +1,38 @@
+能变现！Grass已经上线了代币，流程是：
+积分 → GRASS代币 → 卖出换USDT
+不过现在积分兑换代币需要等每个Epoch（纪元）结束才能结算，目前是Epoch 1阶段。
+结算后GRASS代币可以直接转到币安卖掉，现在GRASS在交易所有交易，价值还不错😊
+先把App装好挂着，积分慢慢累积，到时候一起兑换！You said: 这里要怎么选择这里要怎么选择14:14往下滚动页面，找到 **Grass DesktopSonnet 4.6
+主网站：https://www.grass.io
+积分仪表盘：https://dashboard.getgrass.io
+官方文档：https://grass-foundation.gitbook.io
+
+GITEE api: 6czP5PF9.tAXdUc
+
+198812Tj
+Ava147258
+
+dogdog.app
+
+www.xitongyuan.com 
+
+TCouAJtYDVAkmbQUnMgDcWGEMp7q2hPVZx
+
+在黑色命令窗口输入：
+py -3.11 launcher.py
+
+文件夹指令：notepad config.py
+
+金钥：QK4YE0LkBM7arcz7x6ZFoJXQ5ztKsUIpY7dmZkvAuZC2LMasap0acjaAqhzMtqzG
+币安API密钥：7QE53EQ23DVzOp4FzZlXHYT1wIa8OBubRL5iXNknIydRPEaG3Or0qK1RUJRpVsI4
+
+文件夹指令：notepad config_multi.py
+
+重新启动：
+python bot.py
+
+以后想停止交易并清仓，步骤如下：
+第一步： 按 Ctrl+C 停止机器人
+第二步： 输入一键清仓命令：python close_all.py
+就会自动把所有持仓的币卖掉，回到 USDT
+
