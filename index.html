@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>支付宝收款</title>
+
+<style>
+body{
+    margin:0;
+    padding:0;
+    background:#1677ff;
+    font-family:Arial;
+    text-align:center;
+    color:white;
+}
+
+.box{
+    padding:30px;
+}
+
+h1{
+    font-size:32px;
+}
+
+.desc{
+    margin-top:15px;
+    font-size:18px;
+    line-height:1.8;
+}
+
+.qr{
+    margin-top:25px;
+}
+
+.qr img{
+    width:320px;
+    max-width:90%;
+    border-radius:20px;
+    background:white;
+    padding:15px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    background:#00c853;
+    color:white;
+    padding:16px 35px;
+    border-radius:15px;
+    text-decoration:none;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.tip{
+    margin-top:25px;
+    opacity:0.9;
+    font-size:16px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+
+<h1>💰 支付宝收款</h1>
+
+<div class="desc">
+感谢支持 ❤️<br>
+点击下方按钮即可打开支付宝付款
+</div>
+
+<div class="qr">
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=400x400&data=https://ur.alipay.com/_4P0RylDb3DTp1YSw8ijV08">
+</div>
+
+<a class="btn"
+href="https://ur.alipay.com/_4P0RylDb3DTp1YSw8ijV08">
+立即付款
+</a>
+
+<div class="tip">
+推荐使用支付宝 App 打开
+</div>
+
+</div>
+
+</body>
+</html>
